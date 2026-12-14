@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T04:26:22+00:00",
-  "record_count": 195,
+  "generated_at": "2026-12-14T04:30:54+00:00",
+  "record_count": 213,
   "providers": [
     "hetzner",
     "linode",
@@ -225,7 +225,7 @@
       "region": "global (base price; some regions cost more)",
       "collection": "api",
       "source_url": "https://api.linode.com/v4/linode/types",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "linode",
@@ -243,7 +243,7 @@
       "region": "global (base price; some regions cost more)",
       "collection": "api",
       "source_url": "https://api.linode.com/v4/linode/types",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "linode",
@@ -261,7 +261,7 @@
       "region": "global (base price; some regions cost more)",
       "collection": "api",
       "source_url": "https://api.linode.com/v4/linode/types",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "linode",
@@ -279,7 +279,7 @@
       "region": "global (base price; some regions cost more)",
       "collection": "api",
       "source_url": "https://api.linode.com/v4/linode/types",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "linode",
@@ -297,7 +297,7 @@
       "region": "global (base price; some regions cost more)",
       "collection": "api",
       "source_url": "https://api.linode.com/v4/linode/types",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "linode",
@@ -315,7 +315,7 @@
       "region": "global (base price; some regions cost more)",
       "collection": "api",
       "source_url": "https://api.linode.com/v4/linode/types",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "linode",
@@ -333,7 +333,7 @@
       "region": "global (base price; some regions cost more)",
       "collection": "api",
       "source_url": "https://api.linode.com/v4/linode/types",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "linode",
@@ -351,7 +351,7 @@
       "region": "global (base price; some regions cost more)",
       "collection": "api",
       "source_url": "https://api.linode.com/v4/linode/types",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "linode",
@@ -369,7 +369,7 @@
       "region": "global (base price; some regions cost more)",
       "collection": "api",
       "source_url": "https://api.linode.com/v4/linode/types",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "linode",
@@ -387,7 +387,7 @@
       "region": "global (base price; some regions cost more)",
       "collection": "api",
       "source_url": "https://api.linode.com/v4/linode/types",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "linode",
@@ -405,7 +405,7 @@
       "region": "global (base price; some regions cost more)",
       "collection": "api",
       "source_url": "https://api.linode.com/v4/linode/types",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "linode",
@@ -423,7 +423,7 @@
       "region": "global (base price; some regions cost more)",
       "collection": "api",
       "source_url": "https://api.linode.com/v4/linode/types",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "linode",
@@ -441,7 +441,7 @@
       "region": "global (base price; some regions cost more)",
       "collection": "api",
       "source_url": "https://api.linode.com/v4/linode/types",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "linode",
@@ -459,7 +459,7 @@
       "region": "global (base price; some regions cost more)",
       "collection": "api",
       "source_url": "https://api.linode.com/v4/linode/types",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "linode",
@@ -477,7 +477,7 @@
       "region": "global (base price; some regions cost more)",
       "collection": "api",
       "source_url": "https://api.linode.com/v4/linode/types",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "linode",
@@ -495,7 +495,7 @@
       "region": "global (base price; some regions cost more)",
       "collection": "api",
       "source_url": "https://api.linode.com/v4/linode/types",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "linode",
@@ -513,7 +513,7 @@
       "region": "global (base price; some regions cost more)",
       "collection": "api",
       "source_url": "https://api.linode.com/v4/linode/types",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "linode",
@@ -531,7 +531,7 @@
       "region": "global (base price; some regions cost more)",
       "collection": "api",
       "source_url": "https://api.linode.com/v4/linode/types",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "linode",
@@ -549,7 +549,7 @@
       "region": "global (base price; some regions cost more)",
       "collection": "api",
       "source_url": "https://api.linode.com/v4/linode/types",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "linode",
@@ -567,7 +567,7 @@
       "region": "global (base price; some regions cost more)",
       "collection": "api",
       "source_url": "https://api.linode.com/v4/linode/types",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "linode",
@@ -585,7 +585,7 @@
       "region": "global (base price; some regions cost more)",
       "collection": "api",
       "source_url": "https://api.linode.com/v4/linode/types",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "linode",
@@ -603,7 +603,7 @@
       "region": "global (base price; some regions cost more)",
       "collection": "api",
       "source_url": "https://api.linode.com/v4/linode/types",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "linode",
@@ -621,7 +621,7 @@
       "region": "global (base price; some regions cost more)",
       "collection": "api",
       "source_url": "https://api.linode.com/v4/linode/types",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "linode",
@@ -639,7 +639,7 @@
       "region": "global (base price; some regions cost more)",
       "collection": "api",
       "source_url": "https://api.linode.com/v4/linode/types",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "linode",
@@ -657,7 +657,7 @@
       "region": "global (base price; some regions cost more)",
       "collection": "api",
       "source_url": "https://api.linode.com/v4/linode/types",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "linode",
@@ -675,7 +675,7 @@
       "region": "global (base price; some regions cost more)",
       "collection": "api",
       "source_url": "https://api.linode.com/v4/linode/types",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "linode",
@@ -693,7 +693,7 @@
       "region": "global (base price; some regions cost more)",
       "collection": "api",
       "source_url": "https://api.linode.com/v4/linode/types",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "linode",
@@ -711,7 +711,7 @@
       "region": "global (base price; some regions cost more)",
       "collection": "api",
       "source_url": "https://api.linode.com/v4/linode/types",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "linode",
@@ -729,7 +729,7 @@
       "region": "global (base price; some regions cost more)",
       "collection": "api",
       "source_url": "https://api.linode.com/v4/linode/types",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "linode",
@@ -747,7 +747,7 @@
       "region": "global (base price; some regions cost more)",
       "collection": "api",
       "source_url": "https://api.linode.com/v4/linode/types",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "linode",
@@ -765,7 +765,7 @@
       "region": "global (base price; some regions cost more)",
       "collection": "api",
       "source_url": "https://api.linode.com/v4/linode/types",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "linode",
@@ -783,7 +783,7 @@
       "region": "global (base price; some regions cost more)",
       "collection": "api",
       "source_url": "https://api.linode.com/v4/linode/types",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "linode",
@@ -801,7 +801,7 @@
       "region": "global (base price; some regions cost more)",
       "collection": "api",
       "source_url": "https://api.linode.com/v4/linode/types",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "linode",
@@ -819,7 +819,7 @@
       "region": "global (base price; some regions cost more)",
       "collection": "api",
       "source_url": "https://api.linode.com/v4/linode/types",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "linode",
@@ -837,7 +837,7 @@
       "region": "global (base price; some regions cost more)",
       "collection": "api",
       "source_url": "https://api.linode.com/v4/linode/types",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "linode",
@@ -855,7 +855,7 @@
       "region": "global (base price; some regions cost more)",
       "collection": "api",
       "source_url": "https://api.linode.com/v4/linode/types",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "linode",
@@ -873,7 +873,7 @@
       "region": "global (base price; some regions cost more)",
       "collection": "api",
       "source_url": "https://api.linode.com/v4/linode/types",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "linode",
@@ -891,7 +891,7 @@
       "region": "global (base price; some regions cost more)",
       "collection": "api",
       "source_url": "https://api.linode.com/v4/linode/types",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "linode",
@@ -909,7 +909,7 @@
       "region": "global (base price; some regions cost more)",
       "collection": "api",
       "source_url": "https://api.linode.com/v4/linode/types",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "linode",
@@ -927,7 +927,7 @@
       "region": "global (base price; some regions cost more)",
       "collection": "api",
       "source_url": "https://api.linode.com/v4/linode/types",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "linode",
@@ -945,7 +945,7 @@
       "region": "global (base price; some regions cost more)",
       "collection": "api",
       "source_url": "https://api.linode.com/v4/linode/types",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "linode",
@@ -963,7 +963,7 @@
       "region": "global (base price; some regions cost more)",
       "collection": "api",
       "source_url": "https://api.linode.com/v4/linode/types",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "linode",
@@ -981,7 +981,7 @@
       "region": "global (base price; some regions cost more)",
       "collection": "api",
       "source_url": "https://api.linode.com/v4/linode/types",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "linode",
@@ -999,7 +999,7 @@
       "region": "global (base price; some regions cost more)",
       "collection": "api",
       "source_url": "https://api.linode.com/v4/linode/types",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "linode",
@@ -1017,7 +1017,7 @@
       "region": "global (base price; some regions cost more)",
       "collection": "api",
       "source_url": "https://api.linode.com/v4/linode/types",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1035,7 +1035,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1053,7 +1053,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1071,7 +1071,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1089,7 +1089,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1107,7 +1107,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1125,7 +1125,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1143,7 +1143,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1161,7 +1161,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1179,7 +1179,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1197,7 +1197,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1215,7 +1215,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1233,7 +1233,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1251,7 +1251,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1269,7 +1269,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1287,7 +1287,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1305,7 +1305,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1323,7 +1323,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1341,7 +1341,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1359,7 +1359,25 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
+    },
+    {
+      "provider": "vultr",
+      "plan": "vx1-c-2c-4g",
+      "label": "vx1",
+      "vcpu": 2,
+      "ram_gb": 4.0,
+      "disk_gb": 1,
+      "arch": "x86",
+      "gpu": null,
+      "price_monthly": 29.2,
+      "price_hourly": 0.04,
+      "currency": "USD",
+      "vat_included": false,
+      "region": "global",
+      "collection": "api",
+      "source_url": "https://api.vultr.com/v2/plans",
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1377,7 +1395,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1395,7 +1413,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1413,7 +1431,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1431,7 +1449,25 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
+    },
+    {
+      "provider": "vultr",
+      "plan": "vx1-c-2c-4g-120s",
+      "label": "vx1",
+      "vcpu": 2,
+      "ram_gb": 4.0,
+      "disk_gb": 120,
+      "arch": "x86",
+      "gpu": null,
+      "price_monthly": 41.2,
+      "price_hourly": 0.056,
+      "currency": "USD",
+      "vat_included": false,
+      "region": "global",
+      "collection": "api",
+      "source_url": "https://api.vultr.com/v2/plans",
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1449,7 +1485,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1467,7 +1503,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1485,7 +1521,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1503,7 +1539,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1521,7 +1557,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1539,7 +1575,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1557,7 +1593,25 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
+    },
+    {
+      "provider": "vultr",
+      "plan": "vx1-c-4c-8g",
+      "label": "vx1",
+      "vcpu": 4,
+      "ram_gb": 8.0,
+      "disk_gb": 1,
+      "arch": "x86",
+      "gpu": null,
+      "price_monthly": 58.4,
+      "price_hourly": 0.08,
+      "currency": "USD",
+      "vat_included": false,
+      "region": "global",
+      "collection": "api",
+      "source_url": "https://api.vultr.com/v2/plans",
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1575,7 +1629,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1593,7 +1647,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1611,7 +1665,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1629,7 +1683,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1647,7 +1701,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1665,7 +1719,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1683,7 +1737,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1701,7 +1755,25 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
+    },
+    {
+      "provider": "vultr",
+      "plan": "vx1-c-4c-8g-240s",
+      "label": "vx1",
+      "vcpu": 4,
+      "ram_gb": 8.0,
+      "disk_gb": 240,
+      "arch": "x86",
+      "gpu": null,
+      "price_monthly": 82.4,
+      "price_hourly": 0.113,
+      "currency": "USD",
+      "vat_included": false,
+      "region": "global",
+      "collection": "api",
+      "source_url": "https://api.vultr.com/v2/plans",
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1719,7 +1791,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1737,7 +1809,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1755,7 +1827,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1773,7 +1845,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1791,7 +1863,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1809,7 +1881,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1827,7 +1899,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1845,7 +1917,25 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
+    },
+    {
+      "provider": "vultr",
+      "plan": "vx1-c-8c-16g",
+      "label": "vx1",
+      "vcpu": 8,
+      "ram_gb": 16.0,
+      "disk_gb": 1,
+      "arch": "x86",
+      "gpu": null,
+      "price_monthly": 116.8,
+      "price_hourly": 0.16,
+      "currency": "USD",
+      "vat_included": false,
+      "region": "global",
+      "collection": "api",
+      "source_url": "https://api.vultr.com/v2/plans",
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1863,7 +1953,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1881,7 +1971,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1899,7 +1989,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1917,7 +2007,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1935,7 +2025,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1953,7 +2043,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1971,7 +2061,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -1989,7 +2079,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2007,7 +2097,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2025,7 +2115,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2043,7 +2133,25 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
+    },
+    {
+      "provider": "vultr",
+      "plan": "vx1-c-8c-16g-480s",
+      "label": "vx1",
+      "vcpu": 8,
+      "ram_gb": 16.0,
+      "disk_gb": 480,
+      "arch": "x86",
+      "gpu": null,
+      "price_monthly": 164.8,
+      "price_hourly": 0.226,
+      "currency": "USD",
+      "vat_included": false,
+      "region": "global",
+      "collection": "api",
+      "source_url": "https://api.vultr.com/v2/plans",
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2061,7 +2169,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2079,7 +2187,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2097,7 +2205,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2115,7 +2223,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2133,7 +2241,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2151,7 +2259,25 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
+    },
+    {
+      "provider": "vultr",
+      "plan": "vx1-c-16c-32g",
+      "label": "vx1",
+      "vcpu": 16,
+      "ram_gb": 32.0,
+      "disk_gb": 1,
+      "arch": "x86",
+      "gpu": null,
+      "price_monthly": 233.6,
+      "price_hourly": 0.32,
+      "currency": "USD",
+      "vat_included": false,
+      "region": "global",
+      "collection": "api",
+      "source_url": "https://api.vultr.com/v2/plans",
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2169,7 +2295,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2187,7 +2313,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2205,7 +2331,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2223,7 +2349,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2241,7 +2367,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2259,7 +2385,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2277,7 +2403,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2295,7 +2421,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2313,7 +2439,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2331,7 +2457,25 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
+    },
+    {
+      "provider": "vultr",
+      "plan": "vx1-c-16c-32g-960s",
+      "label": "vx1",
+      "vcpu": 16,
+      "ram_gb": 32.0,
+      "disk_gb": 960,
+      "arch": "x86",
+      "gpu": null,
+      "price_monthly": 329.6,
+      "price_hourly": 0.452,
+      "currency": "USD",
+      "vat_included": false,
+      "region": "global",
+      "collection": "api",
+      "source_url": "https://api.vultr.com/v2/plans",
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2349,7 +2493,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2367,7 +2511,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2385,7 +2529,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2403,7 +2547,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2421,7 +2565,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2439,7 +2583,25 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
+    },
+    {
+      "provider": "vultr",
+      "plan": "vx1-c-32c-64g",
+      "label": "vx1",
+      "vcpu": 32,
+      "ram_gb": 64.0,
+      "disk_gb": 1,
+      "arch": "x86",
+      "gpu": null,
+      "price_monthly": 467.2,
+      "price_hourly": 0.64,
+      "currency": "USD",
+      "vat_included": false,
+      "region": "global",
+      "collection": "api",
+      "source_url": "https://api.vultr.com/v2/plans",
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2457,7 +2619,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2475,7 +2637,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2493,7 +2655,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2511,7 +2673,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2529,7 +2691,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2547,7 +2709,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2565,7 +2727,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2583,7 +2745,25 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
+    },
+    {
+      "provider": "vultr",
+      "plan": "vx1-c-32c-64g-1920s",
+      "label": "vx1",
+      "vcpu": 32,
+      "ram_gb": 64.0,
+      "disk_gb": 1920,
+      "arch": "x86",
+      "gpu": null,
+      "price_monthly": 659.2,
+      "price_hourly": 0.903,
+      "currency": "USD",
+      "vat_included": false,
+      "region": "global",
+      "collection": "api",
+      "source_url": "https://api.vultr.com/v2/plans",
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2601,7 +2781,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2619,7 +2799,25 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
+    },
+    {
+      "provider": "vultr",
+      "plan": "vx1-c-48c-96g",
+      "label": "vx1",
+      "vcpu": 48,
+      "ram_gb": 96.0,
+      "disk_gb": 1,
+      "arch": "x86",
+      "gpu": null,
+      "price_monthly": 700.8,
+      "price_hourly": 0.96,
+      "currency": "USD",
+      "vat_included": false,
+      "region": "global",
+      "collection": "api",
+      "source_url": "https://api.vultr.com/v2/plans",
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2637,7 +2835,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2655,7 +2853,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2673,7 +2871,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2691,7 +2889,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2709,7 +2907,25 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
+    },
+    {
+      "provider": "vultr",
+      "plan": "vx1-c-64c-128g",
+      "label": "vx1",
+      "vcpu": 64,
+      "ram_gb": 128.0,
+      "disk_gb": 1,
+      "arch": "x86",
+      "gpu": null,
+      "price_monthly": 934.4,
+      "price_hourly": 1.28,
+      "currency": "USD",
+      "vat_included": false,
+      "region": "global",
+      "collection": "api",
+      "source_url": "https://api.vultr.com/v2/plans",
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2727,7 +2943,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2745,7 +2961,25 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
+    },
+    {
+      "provider": "vultr",
+      "plan": "vx1-c-48c-96g-2880s",
+      "label": "vx1",
+      "vcpu": 48,
+      "ram_gb": 96.0,
+      "disk_gb": 2880,
+      "arch": "x86",
+      "gpu": null,
+      "price_monthly": 988.8,
+      "price_hourly": 1.35452,
+      "currency": "USD",
+      "vat_included": false,
+      "region": "global",
+      "collection": "api",
+      "source_url": "https://api.vultr.com/v2/plans",
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2763,7 +2997,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2781,7 +3015,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2799,25 +3033,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
-    },
-    {
-      "provider": "vultr",
-      "plan": "vcg-l40s-16c-180g-48vram",
-      "label": "vcg",
-      "vcpu": 16,
-      "ram_gb": 180.0,
-      "disk_gb": 1200,
-      "arch": "x86",
-      "gpu": "NVIDIA_L40S",
-      "price_monthly": 1122.91,
-      "price_hourly": 1.671,
-      "currency": "USD",
-      "vat_included": false,
-      "region": "global",
-      "collection": "api",
-      "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2835,7 +3051,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2853,7 +3069,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2871,7 +3087,25 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
+    },
+    {
+      "provider": "vultr",
+      "plan": "vcg-l40s-16c-180g-48vram",
+      "label": "vcg",
+      "vcpu": 16,
+      "ram_gb": 180.0,
+      "disk_gb": 1200,
+      "arch": "x86",
+      "gpu": "NVIDIA_L40S",
+      "price_monthly": 1203.12,
+      "price_hourly": 1.671,
+      "currency": "USD",
+      "vat_included": false,
+      "region": "global",
+      "collection": "api",
+      "source_url": "https://api.vultr.com/v2/plans",
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2889,7 +3123,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2907,7 +3141,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2925,7 +3159,25 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
+    },
+    {
+      "provider": "vultr",
+      "plan": "vx1-c-64c-128g-3840s",
+      "label": "vx1",
+      "vcpu": 64,
+      "ram_gb": 128.0,
+      "disk_gb": 3840,
+      "arch": "x86",
+      "gpu": null,
+      "price_monthly": 1318.4,
+      "price_hourly": 1.806,
+      "currency": "USD",
+      "vat_included": false,
+      "region": "global",
+      "collection": "api",
+      "source_url": "https://api.vultr.com/v2/plans",
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2943,7 +3195,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2961,7 +3213,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2979,7 +3231,25 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
+    },
+    {
+      "provider": "vultr",
+      "plan": "vx1-c-96c-192g",
+      "label": "vx1",
+      "vcpu": 96,
+      "ram_gb": 192.0,
+      "disk_gb": 1,
+      "arch": "x86",
+      "gpu": null,
+      "price_monthly": 1401.6,
+      "price_hourly": 1.92,
+      "currency": "USD",
+      "vat_included": false,
+      "region": "global",
+      "collection": "api",
+      "source_url": "https://api.vultr.com/v2/plans",
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -2997,7 +3267,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -3015,7 +3285,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -3033,7 +3303,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -3051,7 +3321,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -3069,7 +3339,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -3087,7 +3357,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -3105,7 +3375,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -3123,7 +3393,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -3141,7 +3411,25 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
+    },
+    {
+      "provider": "vultr",
+      "plan": "vx1-c-96c-192g-5760s",
+      "label": "vx1",
+      "vcpu": 96,
+      "ram_gb": 192.0,
+      "disk_gb": 5760,
+      "arch": "x86",
+      "gpu": null,
+      "price_monthly": 1977.6,
+      "price_hourly": 2.709,
+      "currency": "USD",
+      "vat_included": false,
+      "region": "global",
+      "collection": "api",
+      "source_url": "https://api.vultr.com/v2/plans",
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -3159,7 +3447,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -3177,7 +3465,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -3195,7 +3483,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -3213,7 +3501,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -3231,7 +3519,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -3249,7 +3537,25 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
+    },
+    {
+      "provider": "vultr",
+      "plan": "vx1-c-192c-384g",
+      "label": "vx1",
+      "vcpu": 192,
+      "ram_gb": 384.0,
+      "disk_gb": 1,
+      "arch": "x86",
+      "gpu": null,
+      "price_monthly": 2803.2,
+      "price_hourly": 3.84,
+      "currency": "USD",
+      "vat_included": false,
+      "region": "global",
+      "collection": "api",
+      "source_url": "https://api.vultr.com/v2/plans",
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -3267,7 +3573,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -3285,7 +3591,25 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
+    },
+    {
+      "provider": "vultr",
+      "plan": "vx1-c-192c-384g-11520s",
+      "label": "vx1",
+      "vcpu": 192,
+      "ram_gb": 384.0,
+      "disk_gb": 11520,
+      "arch": "x86",
+      "gpu": null,
+      "price_monthly": 3955.2,
+      "price_hourly": 5.418,
+      "currency": "USD",
+      "vat_included": false,
+      "region": "global",
+      "collection": "api",
+      "source_url": "https://api.vultr.com/v2/plans",
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -3303,7 +3627,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -3321,7 +3645,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -3339,7 +3663,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -3357,7 +3681,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -3375,7 +3699,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -3393,7 +3717,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -3411,7 +3735,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -3429,25 +3753,7 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
-    },
-    {
-      "provider": "vultr",
-      "plan": "vcg-mi355x-252c-2872g-2304vram",
-      "label": "vdm",
-      "vcpu": 252,
-      "ram_gb": 2872.0,
-      "disk_gb": 14336,
-      "arch": "x86",
-      "gpu": null,
-      "price_monthly": 15125.6,
-      "price_hourly": 20.72,
-      "currency": "USD",
-      "vat_included": false,
-      "region": "global",
-      "collection": "api",
-      "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -3458,14 +3764,14 @@
       "disk_gb": 13312,
       "arch": "x86",
       "gpu": null,
-      "price_monthly": 16074.24,
-      "price_hourly": 23.92,
+      "price_monthly": 25276,
+      "price_hourly": 35.6,
       "currency": "USD",
       "vat_included": false,
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -3476,32 +3782,32 @@
       "disk_gb": 14336,
       "arch": "x86",
       "gpu": null,
-      "price_monthly": 24810.24,
-      "price_hourly": 36.92,
+      "price_monthly": 26784,
+      "price_hourly": 37.2,
       "currency": "USD",
       "vat_included": false,
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
-      "plan": "vcg-b200-248c-2826g-1536vram",
+      "plan": "vcg-mi355x-252c-2872g-2304vram",
       "label": "vdm",
-      "vcpu": 248,
-      "ram_gb": 2826.0,
-      "disk_gb": 13312,
+      "vcpu": 252,
+      "ram_gb": 2872.0,
+      "disk_gb": 14336,
       "arch": "x86",
       "gpu": null,
-      "price_monthly": 45696,
-      "price_hourly": 68,
+      "price_monthly": 41414.4,
+      "price_hourly": 57.52,
       "currency": "USD",
       "vat_included": false,
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
     },
     {
       "provider": "vultr",
@@ -3519,7 +3825,25 @@
       "region": "global",
       "collection": "api",
       "source_url": "https://api.vultr.com/v2/plans",
-      "verified_date": "2026-12-07"
+      "verified_date": "2026-12-14"
+    },
+    {
+      "provider": "vultr",
+      "plan": "vcg-b200-248c-2826g-1536vram",
+      "label": "vdm",
+      "vcpu": 248,
+      "ram_gb": 2826.0,
+      "disk_gb": 13312,
+      "arch": "x86",
+      "gpu": null,
+      "price_monthly": 48902.4,
+      "price_hourly": 67.92,
+      "currency": "USD",
+      "vat_included": false,
+      "region": "global",
+      "collection": "api",
+      "source_url": "https://api.vultr.com/v2/plans",
+      "verified_date": "2026-12-14"
     }
   ]
 }
